@@ -8,4 +8,4 @@ Desenvolvedores: Fernando Barbosa; Juliano dos Santos Cordeiro.
 
 Turma:2018/2
 
-[Estrutura do Projeto](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Estrutura-do-Projeto)
+[Documento de Arquitetura de Software - Prova Pro](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Prova-Pro)
