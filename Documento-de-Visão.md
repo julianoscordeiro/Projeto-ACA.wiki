@@ -16,15 +16,14 @@ O Prova Pro permite ao professor criar questões de múltipla escolha e, partir 
 
 Este documento será utilizado para organizar as informações para as atividades futuras do trabalho em desenvolvimento. Irá conter informações do contexto do projeto, funcionalidades e características organizadas neste para facilitar o desenvolvimento do projeto.
 
-1.4 Acrônimos
-
 2. Posicionamento
 
 2.1 Descrição do Problema
 
 Problemática proposta pelo professor José Pedro Simão para auxiliar docentes em suas atividades de elaboração e correção de provas.
 
-O problema: Tempo e esforço gasto na atividade de correção e elaboração de avaliações.  
+Problema | Tempo e esforço gasto na atividade de correção e elaboração de avaliações.
+-------- | -----------------------------
 
 Afeta: Docentes em geral.
 
