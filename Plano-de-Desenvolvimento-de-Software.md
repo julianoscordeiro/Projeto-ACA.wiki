@@ -109,7 +109,9 @@ O Recurso Humano do projeto possui dois membros:
 
 4.3 Controle e Monitoramento do Projeto
 
-A execução das atividades de cada entrega serão gerenciados através de [issues](https://github.com/julianoscordeiro/Projeto-ACA/issues) no repositório do GitHub.
+A execução das atividades de cada entrega serão gerenciados através de [issues](https://github.com/julianoscordeiro/Projeto-ACA/issues) no repositório do GitHub. Cada parte do desenvolvimento esta divida em não iniciado, in progress (em desenvolvimento) e done (concluído), que conterão os issues.
+
+No inicio do projeto o desenvolvimento estava utilizando uma branch para cada caso de uso, posteriormente esta parte foi revista e melhorar organizada, criando então a branch develop para elaboração do Prova Pro. No fim de cada etapa é realizado um commit para branch Master.
 
 Gerenciamento de Riscos:
 
