@@ -81,7 +81,7 @@ As tecnologias utilizadas no desenvolvimento do sistema são open-source ou suas
 Descrição | Nome
 --------- | ------------
 Desenvolvimento do Sistema | [Visual Studio Code](https://code.visualstudio.com/)
-Framework | [Framework PHP Laravel 5.8](https://laravel.com/)
+Framework | [Framework PHP Laravel 5.8](https://laravel.com/docs/4.2)
 Tema para View | [Blk](https://demos.creative-tim.com/blk-design-system/docs/1.0/getting-started/quick-start.html)
 Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/products/workbench/)
 Modelo de Documentação | [Template]( https://www.dca.ufrn.br/~anderson/FTP/dca0120/modelodocarquiteturasoftware.doc.)
