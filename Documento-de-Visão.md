@@ -58,7 +58,7 @@ Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opç
 Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
 Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | A desenvolver
 Adicionar provas a turmas | Média | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
-Gerenciar Correções | Média | Conforme prototipagem | A desenvolver
+Gerenciar Correções | Média | Conforme [Prototipagem](https://user-images.githubusercontent.com/53874458/63641765-2b8da380-c68a-11e9-94e3-ad2667ec9cab.png) | A desenvolver
 
 **4. Ambiente do Usuário**
 
