@@ -66,7 +66,17 @@ Os [casos de uso](https://user-images.githubusercontent.com/53874458/65055951-74
 
 **5. Visão Lógica**
 
+[MVC](https://user-images.githubusercontent.com/53874458/65059727-e721ba80-d94c-11e9-9cca-c6e70ce962d0.png)
+
 5.1 Visão Geral
+
+A camada de View é responsável pelo front-end, estabelecendo a comunicação entre o usuário e a aplicação. A comunicação acontece apenas com a _Controller_, através de requisições.
+
+A camada Controller processa as ação do sistema. É uma ponte de ligação entre a Model e a_ View_, ela interpreta os eventos que acontecem na View, e opera e valida os dados que estão na Model, estabelecendo a comunicação com o database que armazena estes dados no banco de dados.
+
+A camada de Model representa os dados da aplicação, é onde ocorre o tratamento da escrita, validação e leitura dos dados. A Model, armazena se necessário os dados no database, e se comunica com a Controller quando houver necessidade de exibição.
+
+Routes esta camada que reconhece URLs e direciona a uma Controller especifica.
 
 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
