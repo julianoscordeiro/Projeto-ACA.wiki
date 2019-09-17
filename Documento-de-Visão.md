@@ -2,7 +2,8 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
-16/09/2019 | 1.0 | Formatação do documento | Juliano Cordeiro
+28/08/2019 | 1.0 | Introdução; Item 5.3 | Juliano Cordeiro
+16/09/2019 | 1.1 | Formatação do documento; Itens 1, 2, 3, 5 e 6 | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -72,8 +73,8 @@ O sistema tem como objetivo auxiliar as atividades docentes do professor para qu
 5.2 Suposições e Dependências
 Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de uso de computador e sobre elaboração de questões, provas e lista de alunos. 
 
-5.3 Licenciamento e Instalação
-As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são open-source ou suas versão gratuitas.
+5.3 Ferramentas, Licenciamento e Instalação
+As tecnologias utilizadas no desenvolvimento do sistema são open-source ou suas versão gratuitas.
 
 Descrição | Nome
 --------- | ------------
