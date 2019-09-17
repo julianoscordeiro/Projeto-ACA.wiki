@@ -1,5 +1,9 @@
 Histórico da Revisão
 
+Data | Versão | Descrição | Autor
+---- | ------ | --------- | -----
+
+
 1. Introdução
 
 Este documento objetiva, analisar e definir os recursos para o desenvolvimento do sistema Prova Pro. Para isso, serão necessários a elaboração de alguns artefatos como descrição de caso de uso, diagrama de sequencia e planejamentos das iterações, necessários para atender os usuários (docentes) na utilização da aplicação.
@@ -55,6 +59,29 @@ Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de op�
 Adicionar provas a turmas | Média | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
 Gerenciar Correções | Média | Conforme prototipagem | A desenvolver
 
+4. Ambiente do Usuário
 
+O sistema será implementado e testado em um servidor web, onde poderá ser acessado de qualquer navegador com acesso a internet.
+
+5. Visão Geral do Sistema
+
+5.1 Perspectiva do Sistema
+
+O sistema tem como objetivo auxiliar as atividades docentes do professor para que o mesmo possa elaborar suas provas, imprimi-las e aplica-las em suas turmas, corrigindo-as posteriormente pela plataforma.
+
+5.2 Suposições e Dependências
+Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de computação e sobre elaboração de questões, provas e lista de alunos. 
+
+5.3 Licenciamento e Instalação
+As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são “open-source license” ou gratuitos.
+
+Desenvolvimento do Sistema | [Visual Studio Code](https://code.visualstudio.com/)
+Framework | Framework PHP Laravel 5.8](https://laravel.com/)
+Tema para View | [BLK](https://demos.creative-tim.com/blk-design-system/docs/1.0/getting-started/quick-start.html)
+Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/products/workbench/)
+
+6. Requisitos Funcionais do Sistema
+
+6.1 Tabela de Requisitos
 
 
