@@ -30,7 +30,7 @@ O presente documento está dividido em:
 
 1.4 Referências
 
-Diagrama de Casos de Uso
+[Diagrama de Caso de Uso](https://user-images.githubusercontent.com/53874458/65055545-be49f700-d945-11e9-911c-db25cba79631.png)
 
 [Uma pausa no Laravel para entender a arquitetura MVC](http://www.mundointerativo.com/2017/09/08/how-learn-mvc-architecture-design-patterns/)
 
@@ -53,6 +53,15 @@ A arquitetura definida:
 O sistema deverá ser desenvolvido usando [Laravel](https://laravel.com), um framework escrito na linguagem PHP com base no padrão de arquitetura MVC (Model-View-Controller). 
 
 **4. Visão dos Casos de Uso**
+
+Os casos de uso principais:
+* <<CRUD>> UC01 – Manter Questões.
+* <<CRUD>> UC02 – Manter Provas.
+* <<CRUD>> UC03 – Manter Turmas.
+* <<CRUD>> UC04 – Manter Alunos.
+* UC05 – Adicionar Provas.
+* <<CRUD>> UC06 – Manter Correção de Provas.
+* UC07 – Visualizar Relatórios de Notas.
 
 **5. Visão Lógica**
 
