@@ -3,7 +3,7 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
 16/09/2019 | 1.0 | Criação do documento | Juliano Cordeiro
-17/09/2019 | 1.1 | Formatação do Documento; Itens | Juliano Cordeiro
+17/09/2019 | 1.1 | Formatação do Documento; Itens 1, 2, 3 e 4| Juliano Cordeiro
 
 1. Introdução
 
