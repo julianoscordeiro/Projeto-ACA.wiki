@@ -32,6 +32,8 @@ O presente documento está dividido em:
 
 Diagrama de Casos de Uso
 
+[Uma pausa no Laravel para entender a arquitetura MVC](http://www.mundointerativo.com/2017/09/08/how-learn-mvc-architecture-design-patterns/)
+
 **2. Representação da Arquitetura**
 
 ![MVC padrão Laravel](https://user-images.githubusercontent.com/53874458/65046673-7328e780-d937-11e9-9a05-8fadf119bd0c.png)
@@ -45,6 +47,10 @@ A imagem mostra o funcionamento da arquitetura MVC aplicada no framework Laravel
 5. A View renderiza e retorna a página para os usuários no navegador.
 
 **3. Restrições de Arquitetura e Metas**
+
+A arquitetura definida:
+
+O sistema deverá ser desenvolvido usando [Laravel](https://laravel.com), um framework escrito na linguagem PHP com base no padrão de arquitetura MVC (Model-View-Controller). 
 
 **4. Visão dos Casos de Uso**
 
@@ -65,6 +71,11 @@ A imagem mostra o funcionamento da arquitetura MVC aplicada no framework Laravel
 **7. Visão de Dados**
 
 7.1 Modelo Lógico
+
+[Diagrama de banco de dados do sistema](https://github.com/julianoscordeiro/Projeto-ACA/files/3621692/Modelo.de.Banco.de.Dados.1.pdf), feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
+
+![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/65048449-8093a100-d93a-11e9-9a82-3c92a070ace3.png)
+
 
 **8. Visão de implantação**
 
