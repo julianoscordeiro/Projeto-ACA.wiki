@@ -73,8 +73,10 @@ O sistema tem como objetivo auxiliar as atividades docentes do professor para qu
 Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de computação e sobre elaboração de questões, provas e lista de alunos. 
 
 5.3 Licenciamento e Instalação
-As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são “open-source license” ou gratuitos.
+As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são open-source ou suas versão gratuitas.
 
+Descrição | Nome (Link)
+--------- | ------------
 Desenvolvimento do Sistema | [Visual Studio Code](https://code.visualstudio.com/)
 Framework | Framework PHP Laravel 5.8](https://laravel.com/)
 Tema para View | [BLK](https://demos.creative-tim.com/blk-design-system/docs/1.0/getting-started/quick-start.html)
