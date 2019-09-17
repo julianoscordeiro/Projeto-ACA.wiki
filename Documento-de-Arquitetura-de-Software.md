@@ -54,14 +54,15 @@ O sistema deverá ser desenvolvido usando [Laravel](https://laravel.com), um fra
 
 **4. Visão dos Casos de Uso**
 
-Os casos de uso principais:
-* <<CRUD>> UC01 – Manter Questões.
-* <<CRUD>> UC02 – Manter Provas.
-* <<CRUD>> UC03 – Manter Turmas.
-* <<CRUD>> UC04 – Manter Alunos.
+Os [casos de uso](https://user-images.githubusercontent.com/53874458/65055951-74addc00-d946-11e9-8168-e40e607623fc.png) expandidos:
+* CRUD UC01 – Manter Questões.
+* CRUD UC02 – [Manter Provas](https://github.com/julianoscordeiro/Projeto-ACA/issues/23#issuecomment-532276288).
+* CRUD UC03 – Manter Turmas.
+* CRUD UC04 – Manter Alunos.
 * UC05 – Adicionar Provas.
-* <<CRUD>> UC06 – Manter Correção de Provas.
-* UC07 – Visualizar Relatórios de Notas.
+* CRUD UC06 – Manter Correção de Provas.
+* CRUD UC07 - Cadastrar respostas do gabarito.
+* rep UC08 – Visualizar Relatórios de Notas.
 
 **5. Visão Lógica**
 
