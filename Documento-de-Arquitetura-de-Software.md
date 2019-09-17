@@ -42,7 +42,7 @@ Diagrama de Casos de Uso
 
 **2. Representação da Arquitetura**
 
-![MVC](/Users/Lucax/Juliano/PI)
+Representacao arquitetura.png
 
 **3. Restrições de Arquitetura e Metas**
 
