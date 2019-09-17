@@ -52,18 +52,18 @@ Administradores do Sistema | Responsáveis por manter o sistema.
 
 Necessidade | Prioridade | Preocupações | Situação Atual
 ----------- | ---------- | ------------ | ----------
-Acessar o sistema | Alta | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login criadas; concluir a funcionalidade recupera e-mail e senha
-Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Em desenvolvimento: configurar mostrar imagem em visualizar questão, editar icons  
-Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
+Acessar o sistema | Alta | * Criar sistema de autenticação de usuário; * Criar um template default | Tela inicial, de registro e login criadas; concluir a funcionalidade recupera e-mail e senha
+Gerenciar questões | Alta | * Criar listagem de questões do usuário; * Criar opção para criar novas questões; * Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Em desenvolvimento: configurar mostrar imagem em visualizar questão, editar icons  
+Gerenciar provas | Alta | * Criar listagem de provas; Criar acesso para criar nova prova; * Criar menu de opções das provas: buscar, visualizar, excluir, editar; * Criar formulário de criação de provas; Criar listagem de questões; * Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
 Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | A desenvolver
-Adicionar provas a turmas | Média | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
+Adicionar provas a turmas | Média | * Criar listagem de provas; * Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; * Criar formulário da prova e valores de questão; * Criar opção embaralhar prova; * Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
 Gerenciar Correções | Média | Conforme prototipagem | A desenvolver
 
 4. Ambiente do Usuário
 
 O sistema será implementado e testado em um servidor web, onde poderá ser acessado de qualquer navegador com acesso a internet.
 
-5. Visão Geral do Sistema
+**5. Visão Geral do Sistema**
 
 5.1 Perspectiva do Sistema
 
@@ -78,8 +78,8 @@ As tecnologias utilizadas durante o desenvolvimento e utilização do sistema s�
 Descrição | Nome (Link)
 --------- | ------------
 Desenvolvimento do Sistema | [Visual Studio Code](https://code.visualstudio.com/)
-Framework | Framework PHP Laravel 5.8](https://laravel.com/)
-Tema para View | [BLK](https://demos.creative-tim.com/blk-design-system/docs/1.0/getting-started/quick-start.html)
+Framework | [Framework PHP Laravel 5.8](https://laravel.com/)
+Tema para View | [Blk](https://demos.creative-tim.com/blk-design-system/docs/1.0/getting-started/quick-start.html)
 Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/products/workbench/)
 
 6. Requisitos Funcionais do Sistema
