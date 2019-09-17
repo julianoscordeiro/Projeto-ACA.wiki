@@ -8,13 +8,41 @@ Data | Versão | Descrição | Autor
 
 1.1 Finalidade
 
+Este documento detalha a arquitetura utilizada no desenvolvimento do sistema Prova Pro.
+
 1.2 Escopo 
+
+A documentação trata da implementação arquitetura do sistema no desenvolvimento. Tem como base os diagramas de casos de uso, os diagramas de classe, a visão lógica do sistema com o detalhamento da arquitetura MVC (Model-View-Controller).
 
 1.3 Visão Geral
 
+O presente documento está dividido em:
+
+* Introdução
+
+* Representação da Arquitetura
+
+* Restrição de Arquitetura e Metas
+
+* Visão de Casos de Uso
+
+* Visão Lógica
+
+* Visão de Implementação
+
+* Visão de Dados
+
+* Tamanho e Desempenho
+
+* Qualidade
+
 1.4 Referências
 
+Diagrama de Casos de Uso
+
 **2. Representação da Arquitetura**
+
+![MVC](/Users/Lucax/Juliano/PI)
 
 **3. Restrições de Arquitetura e Metas**
 
