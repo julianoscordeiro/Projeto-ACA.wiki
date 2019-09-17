@@ -42,7 +42,15 @@ Diagrama de Casos de Uso
 
 **2. Representação da Arquitetura**
 
-Representacao arquitetura.png
+[MVC padrão Laravel](https://user-images.githubusercontent.com/53874458/65046673-7328e780-d937-11e9-9a05-8fadf119bd0c.png)
+
+A imagem mostra o funcionamento da arquitetura MVC aplicada no framework Laravel, quando o usuário acessa o sistema.
+
+* O Browser faz uma solicitação para o URL e o pedido atinge o Laravel router, estrutura obtém a rota correta.
+* O Router mapeia o URL atribuindo a um Controller, para a manipulação da solicitação interagindo com o modelo.
+* O Model retorna dados para a ação da Controller.
+* A Controller, passa os dados para a View.
+* A View renderiza e retorna a página para os usuários no navegador.
 
 **3. Restrições de Arquitetura e Metas**
 
