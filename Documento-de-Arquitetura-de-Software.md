@@ -72,14 +72,18 @@ O sistema deverá ser desenvolvido usando [Laravel](https://laravel.com), um fra
 
 7.1 Modelo Lógico
 
-[Diagrama de banco de dados do sistema](https://github.com/julianoscordeiro/Projeto-ACA/files/3621692/Modelo.de.Banco.de.Dados.1.pdf), feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
+[Diagrama de banco de dados](https://github.com/julianoscordeiro/Projeto-ACA/files/3621692/Modelo.de.Banco.de.Dados.1.pdf), feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
 
 ![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/65048449-8093a100-d93a-11e9-9a82-3c92a070ace3.png)
-
 
 **8. Visão de implantação**
 
 **9. Tamanho e Desempenho**
 
+O objetivo do sistema é fazer com que o máximo de usuários consigam acessar a aplicação e utilizar suas funcionalidades de forma rápida, afim de otimizar o tempo gasto com correção e elaboração de provas. Porem, os fatores de desempenho dependem do servidor hospedeiro.
+
 **10. Qualidade**
+
+Com a definição da arquitetura dividida em três partes principais a aplicação, utilizando o padrão MVC, a manutenção do software se tomar mais simples, pois a estrutura facilita a localização dos trechos de códigos, sendo uma boa solução para o modelo de aplicação web a desenvolver.
+
 
