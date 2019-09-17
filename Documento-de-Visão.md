@@ -6,19 +6,19 @@ Data | Versão | Descrição | Autor
 
 **1. Introdução**
 
-Este documento objetiva, analisar e definir os recursos para o desenvolvimento do sistema Prova Pro. Para isso, serão necessários a elaboração de alguns artefatos como descrição de caso de uso, diagrama de sequencia e planejamentos das iterações, necessários para atender os usuários (docentes) na utilização da aplicação.
+Este documento objetiva, analisar e definir os recursos para o desenvolvimento do sistema Prova Pro. Para isso, serão necessários a elaboração de alguns artefatos como descrição de caso de uso, diagrama de sequencia e planejamentos das iterações necessários para atender os usuários na utilização da aplicação.
 
 1.1 Finalidade
 
-Esse projeto será desenvolvido pelos discentes Fernando Barbosa e Juliano Cordeiro do curso técnico em Desenvolvimento de Sistema do Instituto Federal de Santa Catarina, campus Tubarão. A finalidade é apresentar as principais características e motivações para o desenvolvimento dessa aplicação, descrever os atributos gerais do sistema.
+Esse projeto será desenvolvido pelos discentes Fernando Barbosa e Juliano Cordeiro do curso técnico em Desenvolvimento de Sistema do Instituto Federal de Santa Catarina, campus Tubarão, nas disciplina Projeto Integrador II. A finalidade é apresentar e descrever as características gerais e motivações para o desenvolvimento dessa aplicação.
 
 1.2 Escopo
 
-O Prova Pro permite ao professor criar questões de múltipla escolha e, partir delas, elaborar provas para suas turmas. Além de administrar seus bancos de questões e provas, poderá corrigir os exames pelo sistema, alem de poder criar e gerenciar suas turmas. 
+O Prova Pro permite ao professor criar questões de múltipla escolha e, partir delas, elaborar provas para suas turmas. Além de administrar seus bancos de questões e provas, poderá corrigir os exames pelo sistema. Pela plataforma também poderá criar e gerenciar suas turmas. 
 
 1.3 Visão Geral
 
-Este documento será utilizado para organizar as informações para as atividades futuras do trabalho em desenvolvimento. Irá conter informações do contexto do projeto, funcionalidades e características organizadas neste para facilitar o desenvolvimento do projeto.
+Este documento será utilizado para organizar as informações para as atividades futuras do trabalho em desenvolvimento. Irá conter informações do contexto, funcionalidades e características do projeto.
 
 **2. Posicionamento**
 
@@ -54,7 +54,7 @@ Necessidade | Prioridade | Preocupações | Situação Atual
 ----------- | ---------- | ------------ | ----------
 Acessar o sistema | Alta | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login criadas; concluir a funcionalidade recupera e-mail e senha
 Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Em desenvolvimento: configurar mostrar imagem em visualizar questão, editar icons  
-Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; * Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
+Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
 Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | A desenvolver
 Adicionar provas a turmas | Média | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
 Gerenciar Correções | Média | Conforme prototipagem | A desenvolver
@@ -86,19 +86,13 @@ Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/produc
 
 6.1 Lista de Requisitos
 
-_Requisitos de acesso_
+6.1.1 Requisitos de acesso
 
-RF 01: O Sistema deve solicitar e-mail e senha para acesso.
+[ ] RF 01: O Sistema deve solicitar e-mail e senha para acesso.
 
-RNF 01.02: Não efetuar acesso se o usuário não estiver cadastrado.
+[ ] RF 02: O Sistema deve permitir o cadastro de usuários.
 
-RNF 01.01: Não efetuar acesso se e-mail ou senha informados forem inválidos.
-
-RF 02: O Sistema deve permitir o cadastro de usuários.
-
-RNF 02.01: O sistema possui apenas um tipo de usuário.
-
-RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
+[ ] RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
 
 Requisitos relacionados ao gerenciamento de questões
 
