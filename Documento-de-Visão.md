@@ -7,7 +7,7 @@ Data | Versão | Descrição | Autor
 
 **1. Introdução**
 
-Este documento objetiva, analisar e definir os recursos para o desenvolvimento do sistema Prova Pro. Para isso, serão necessários a elaboração de alguns artefatos como descrição de caso de uso, diagrama de sequencia e planejamentos das iterações necessários para atender os usuários na utilização da aplicação.
+Este documento objetiva, analisar e definir os recursos para o desenvolvimento do sistema Prova Pro. Para isso, serão necessários a elaboração de alguns artefatos como principais necessidades dos usuários ou dos envolvidos, requisitos funcionais e planejamentos das iterações necessários para atender os usuários na utilização da aplicação.
 
 1.1 Finalidade
 
@@ -53,7 +53,7 @@ Administradores do Sistema | Responsáveis por manter o sistema.
 
 Necessidade | Prioridade | Preocupações | Situação Atual
 ----------- | ---------- | ------------ | ----------
-Acessar o sistema | Alta | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login criadas; concluir a funcionalidade recupera e-mail e senha
+Acessar o sistema | Alta | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login concluídas; verificar a funcionalidade recuperar e-mail e senha
 Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Em desenvolvimento: configurar mostrar imagem em visualizar questão, editar icons  
 Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
 Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | A desenvolver
