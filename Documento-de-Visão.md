@@ -70,7 +70,7 @@ O sistema será implementado e testado em um servidor web, onde poderá ser aces
 O sistema tem como objetivo auxiliar as atividades docentes do professor para que o mesmo possa elaborar suas provas, imprimi-las e aplica-las em suas turmas, corrigindo-as posteriormente pela plataforma.
 
 5.2 Suposições e Dependências
-Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de computação e sobre elaboração de questões, provas e lista de alunos. 
+Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de uso de computador e sobre elaboração de questões, provas e lista de alunos. 
 
 5.3 Licenciamento e Instalação
 As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são open-source ou suas versão gratuitas.
@@ -88,94 +88,57 @@ Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/produc
 
 6.1.1 Requisitos de acesso
 
-[ ] RF 01: O Sistema deve solicitar e-mail e senha para acesso.
+* RF 01: O Sistema deve solicitar e-mail e senha para acesso.
 
-[ ] RF 02: O Sistema deve permitir o cadastro de usuários.
+* RF 02: O Sistema deve permitir o cadastro de usuários.
 
-[ ] RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
+* RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
 
-Requisitos relacionados ao gerenciamento de questões
+6.1.2 Requisitos relacionados ao gerenciamento de questões
 
-RF 04: Sistema deve permitir o cadastro de questões.
+* RF 04: Sistema deve permitir o cadastro de questões.
 
-RNF 04.01: A questão deve ter no máximo 5 alternativas.
+* RF 05: O Sistema deve permitir a inserção de imagem em questões.
 
-RNF 04.02: A questão deve ter apenas uma alternativa correta.
+* RF 06: O Sistema deve conter um banco de questões do usuário.
 
-RNF 04.03: Não cadastrar questão se não informado o enunciado.
+6.1.3 Requisitos relacionados ao gerenciamento de turmas
 
-RNF 04.04: A questão é disponibilizada para uso em provas apenas com todos os dados informados.
+* RF 07: O Sistema deve permitir o cadastro de turmas.
 
-RF 05: O Sistema deve permitir a inserção de imagem em questões.
+* RF 08: O Sistema deve conter um banco de turmas do usuário.
 
-RNF 05.01: A imagem deve ser no formato JPG ou PNG.
+* RF 09: O Sistema deve permitir o cadastro de alunos.
 
-RF 06: O Sistema deve conter um banco de questões do usuário.
+* RF 10: O Sistema deve permitir a importação lista de alunos.
 
-_Requisitos relacionados ao gerenciamento de turmas_
+* RF 11: O Sistema deve conter um banco de alunos do usuário.
 
-RF 07: O Sistema deve permitir o cadastro de turmas.
+6.1.4 Requisitos relacionados ao gerenciamento de provas
 
-RNF 07.01: Não cadastrar turma se não informado um dos dados do formulário.
+* RF 12: O Sistema deve permitir o cadastro de provas.
 
-RNF 07.02: A turma poderá ser criada sem cadastrar alunos.
+* RF 13: O Sistema deve conter um banco de provas do usuário.
 
-RNF 07.03: A interface do usuário deve conter dica para o preenchimento dos dados e como importar alunos.
+* RF 14: O Sistema deve permitir a vinculação de prova e turma.
 
-RF 08: O Sistema deve conter um banco de turmas do usuário.
+* RF 15: O Sistema deve permitir a emissão de provas.
 
-RF 09: O Sistema deve permitir o cadastro de alunos.
+6.1.5 Requisitos relacionados a correção de provas
 
-RNF 09.01: Não cadastrar aluno se não informado o nome.
+* RF 16: O Sistema deve permitir a importação de imagem.
 
-RF 10: O Sistema deve permitir a importação lista de alunos.
+* RF 17: O Sistema deve permitir o cadastro de gabaritos.
 
-RNF 10.01: O arquivo deve ser no formato XLS ou CSV.
+* RF 18: O Sistema deve permitir a correção de gabaritos.
 
-RF 11: O Sistema deve conter um banco de alunos do usuário.
+* RF 19: O Sistema deve calcular notas de provas.
 
-_Requisitos relacionados ao gerenciamento de provas_
+6.1.6 Requisitos suplementares
 
-RF 12: O Sistema deve permitir o cadastro de provas.
+* RS 01: O Sistema deve operar via interface web.
 
-RNF 12.01: Não cadastrar prova se não informado um dos dados do formulário.
-
-RNF 12.02: A prova é disponibilizada para uso apenas com todos os dados informados.
-
-RNF 12.03: A prova deve valor no máximo decimal. peso definido cada professor
-
-RF 13: O Sistema deve conter um banco de provas do usuário.
-
-RF 14: O Sistema deve permitir a vinculação de prova e turma.
-
-RNF 14.01: Uma prova pode ser vinculada a mais de uma turma.
-
-RF 15: O Sistema deve permitir a emissão de provas.
-
-RNF 15.01: A prova por ser impressa ou salva no formato PDF.
-
-RNF 15.02: A prova possui uma diagramação padrão.
-Requisitos relacionados emissão de relatórios
-
-RF 16: O Sistema deve emitir estatísticas de notas.
-
-_Requisitos relacionados a correção de provas_
-
-RF 17: O Sistema deve permitir a importação de imagem.
-
-RNF 17.01: A imagem deve ser no formato JPG ou PNG.
-
-RF 18: O Sistema deve permitir o cadastro de gabaritos.
-
-RF 19: O Sistema deve permitir a correção de gabaritos.
-
-RF 20: O Sistema deve calcular notas de provas.
-
-_Requisitos suplementares_
-
-RS 01: O Sistema deve operar via interface web.
-
-RS 02: As senhas dos usuários jamais devem ser visíveis, nem mesmo para administradores.
+* RS 02: As senhas dos usuários jamais devem ser visíveis, nem mesmo para administradores.
 
 
 
