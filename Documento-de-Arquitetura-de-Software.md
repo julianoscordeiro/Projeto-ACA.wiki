@@ -2,7 +2,8 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
-16/09/2019 | 1.0 | Estruturação inicial do documento | Juliano Cordeiro
+16/09/2019 | 1.0 | Dados iniciais do documento | Juliano Cordeiro
+17/09/2019 | 1.1 | Formatação do Documento; Itens 1, 2, 3, 4, 5, 7, 9, 10 | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -72,9 +73,9 @@ Os [casos de uso](https://user-images.githubusercontent.com/53874458/65055951-74
 
 A camada de View é responsável pelo front-end, estabelecendo a comunicação entre o usuário e a aplicação. A comunicação acontece apenas com a _Controller_, através de requisições.
 
-A camada Controller processa as ação do sistema. É uma ponte de ligação entre a Model e a_ View_, ela interpreta os eventos que acontecem na View, e opera e valida os dados que estão na Model, estabelecendo a comunicação com o database que armazena estes dados no banco de dados.
+A camada Controller processa as ação do sistema. É uma ponte de ligação entre a _Model_ e a _ View_, ela interpreta os eventos que acontecem na View, e opera e valida os dados que estão na _Model_, estabelecendo a comunicação com o database que armazena estes dados no banco de dados.
 
-A camada de Model representa os dados da aplicação, é onde ocorre o tratamento da escrita, validação e leitura dos dados. A Model, armazena se necessário os dados no database, e se comunica com a Controller quando houver necessidade de exibição.
+A camada de Model representa os dados da aplicação, é onde ocorre o tratamento da escrita, validação e leitura dos dados. A _Model_, armazena se necessário os dados no database, e se comunica com a _Controller_ quando houver necessidade de exibição.
 
 Routes esta camada que reconhece URLs e direciona a uma Controller especifica.
 
