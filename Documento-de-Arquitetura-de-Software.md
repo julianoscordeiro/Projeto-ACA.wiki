@@ -19,21 +19,13 @@ A documentação trata da implementação arquitetura do sistema no desenvolvime
 O presente documento está dividido em:
 
 * Introdução
-
 * Representação da Arquitetura
-
 * Restrição de Arquitetura e Metas
-
 * Visão de Casos de Uso
-
 * Visão Lógica
-
 * Visão de Implementação
-
 * Visão de Dados
-
 * Tamanho e Desempenho
-
 * Qualidade
 
 1.4 Referências
@@ -42,15 +34,15 @@ Diagrama de Casos de Uso
 
 **2. Representação da Arquitetura**
 
-[MVC padrão Laravel](https://user-images.githubusercontent.com/53874458/65046673-7328e780-d937-11e9-9a05-8fadf119bd0c.png)
+![MVC padrão Laravel](https://user-images.githubusercontent.com/53874458/65046673-7328e780-d937-11e9-9a05-8fadf119bd0c.png)
 
 A imagem mostra o funcionamento da arquitetura MVC aplicada no framework Laravel, quando o usuário acessa o sistema.
 
-* O Browser faz uma solicitação para o URL e o pedido atinge o Laravel router, estrutura obtém a rota correta.
-* O Router mapeia o URL atribuindo a um Controller, para a manipulação da solicitação interagindo com o modelo.
-* O Model retorna dados para a ação da Controller.
-* A Controller, passa os dados para a View.
-* A View renderiza e retorna a página para os usuários no navegador.
+1. O Browser faz uma solicitação para o URL e o pedido atinge o Laravel router, estrutura obtém a rota correta.
+2. O Router mapeia o URL atribuindo a um Controller, para a manipulação da solicitação interagindo com o modelo.
+3. O Model retorna dados para a ação da Controller.
+4. A Controller, passa os dados para a View.
+5. A View renderiza e retorna a página para os usuários no navegador.
 
 **3. Restrições de Arquitetura e Metas**
 
