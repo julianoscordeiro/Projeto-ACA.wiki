@@ -71,9 +71,11 @@ O sistema será implementado e testado em um servidor web, onde poderá ser aces
 O sistema tem como objetivo auxiliar as atividades docentes do professor para que o mesmo possa elaborar suas provas, imprimi-las e aplica-las em suas turmas, corrigindo-as posteriormente pela plataforma.
 
 5.2 Suposições e Dependências
+
 Para a utilização do sistema é necessário conexão com internet. Apesar de possuir orientação de uso, o usuário necessita ter um conhecimento mínimo de uso de computador e sobre elaboração de questões, provas e lista de alunos. 
 
 5.3 Ferramentas, Licenciamento e Instalação
+
 As tecnologias utilizadas no desenvolvimento do sistema são open-source ou suas versão gratuitas.
 
 Descrição | Nome
