@@ -34,13 +34,13 @@ Data | Versão | Descrição | Autor
 
 6.3 Controller
 
-7. Visão de Dados
+**7. Visão de Dados**
 
 7.1 Modelo Lógico
 
-8. Visão de implantação
+**8. Visão de implantação**
 
-9. Tamanho e Desempenho
+**9. Tamanho e Desempenho**
 
-10. Qualidade
+**10. Qualidade**
 
