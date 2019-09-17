@@ -2,7 +2,7 @@
 
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
-
+16/09/2019 | 1.0 | Formatação do documento | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -75,7 +75,7 @@ Para a utilização do sistema é necessário conexão com internet. Apesar de p
 5.3 Licenciamento e Instalação
 As tecnologias utilizadas durante o desenvolvimento e utilização do sistema são open-source ou suas versão gratuitas.
 
-Descrição | Nome (Link)
+Descrição | Nome
 --------- | ------------
 Desenvolvimento do Sistema | [Visual Studio Code](https://code.visualstudio.com/)
 Framework | [Framework PHP Laravel 5.8](https://laravel.com/)
@@ -89,60 +89,98 @@ Gerenciamento de Banco de Dados | [Mysql Workbench](https://www.mysql.com/produc
 _Requisitos de acesso_
 
 RF 01: O Sistema deve solicitar e-mail e senha para acesso.
+
 RNF 01.02: Não efetuar acesso se o usuário não estiver cadastrado.
+
 RNF 01.01: Não efetuar acesso se e-mail ou senha informados forem inválidos.
+
 RF 02: O Sistema deve permitir o cadastro de usuários.
+
 RNF 02.01: O sistema possui apenas um tipo de usuário.
+
 RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
+
 Requisitos relacionados ao gerenciamento de questões
+
 RF 04: Sistema deve permitir o cadastro de questões.
+
 RNF 04.01: A questão deve ter no máximo 5 alternativas.
+
 RNF 04.02: A questão deve ter apenas uma alternativa correta.
+
 RNF 04.03: Não cadastrar questão se não informado o enunciado.
+
 RNF 04.04: A questão é disponibilizada para uso em provas apenas com todos os dados informados.
+
 RF 05: O Sistema deve permitir a inserção de imagem em questões.
+
 RNF 05.01: A imagem deve ser no formato JPG ou PNG.
+
 RF 06: O Sistema deve conter um banco de questões do usuário.
 
 _Requisitos relacionados ao gerenciamento de turmas_
 
 RF 07: O Sistema deve permitir o cadastro de turmas.
+
 RNF 07.01: Não cadastrar turma se não informado um dos dados do formulário.
+
 RNF 07.02: A turma poderá ser criada sem cadastrar alunos.
+
 RNF 07.03: A interface do usuário deve conter dica para o preenchimento dos dados e como importar alunos.
+
 RF 08: O Sistema deve conter um banco de turmas do usuário.
+
 RF 09: O Sistema deve permitir o cadastro de alunos.
+
 RNF 09.01: Não cadastrar aluno se não informado o nome.
+
 RF 10: O Sistema deve permitir a importação lista de alunos.
+
 RNF 10.01: O arquivo deve ser no formato XLS ou CSV.
+
 RF 11: O Sistema deve conter um banco de alunos do usuário.
 
 _Requisitos relacionados ao gerenciamento de provas_
 
 RF 12: O Sistema deve permitir o cadastro de provas.
+
 RNF 12.01: Não cadastrar prova se não informado um dos dados do formulário.
+
 RNF 12.02: A prova é disponibilizada para uso apenas com todos os dados informados.
+
 RNF 12.03: A prova deve valor no máximo decimal. peso definido cada professor
+
 RF 13: O Sistema deve conter um banco de provas do usuário.
+
 RF 14: O Sistema deve permitir a vinculação de prova e turma.
+
 RNF 14.01: Uma prova pode ser vinculada a mais de uma turma.
+
 RF 15: O Sistema deve permitir a emissão de provas.
+
 RNF 15.01: A prova por ser impressa ou salva no formato PDF.
+
 RNF 15.02: A prova possui uma diagramação padrão.
 Requisitos relacionados emissão de relatórios
+
 RF 16: O Sistema deve emitir estatísticas de notas.
 
 _Requisitos relacionados a correção de provas_
 
 RF 17: O Sistema deve permitir a importação de imagem.
+
 RNF 17.01: A imagem deve ser no formato JPG ou PNG.
+
 RF 18: O Sistema deve permitir o cadastro de gabaritos.
+
 RF 19: O Sistema deve permitir a correção de gabaritos.
+
 RF 20: O Sistema deve calcular notas de provas.
 
 _Requisitos suplementares_
 
 RS 01: O Sistema deve operar via interface web.
+
 RS 02: As senhas dos usuários jamais devem ser visíveis, nem mesmo para administradores.
 
 
