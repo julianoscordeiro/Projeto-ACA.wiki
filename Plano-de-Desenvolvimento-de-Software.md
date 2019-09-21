@@ -73,8 +73,8 @@ A estrutura de trabalho foi planejada de maneira que cada desenvolvedor possa co
 
 Pessoa | Papel
 ------ | -----
-Juliano Cordeiro | Agile Modeler, Escritor técnico, Desenvolvedor e Tester
-Fernando Barbosa | Agile Modeler, Gerente de Configuração, Desenvolvedor e Tester
+Juliano Cordeiro | Escritor técnico, Gerente de Configuração, Desenvolvedor e Tester
+Fernando Barbosa | Escritor técnico, Gerente de Configuração, Desenvolvedor e Tester
 
 4. Processo de Gerenciamento
 
