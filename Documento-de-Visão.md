@@ -40,7 +40,7 @@ Solução | Uma plataforma web gratuito que auxilie o professor a elaborar prova
 Nome | Descrição
 ---- | ---------
 Docentes | Profissionais que utilizarão do sistema para gerir suas provas e corrigi-las.
-Desenvolvedores | Profissionais da área que implementarão o projeto escrito, que irão produzir o sistema projetado nos documentos posteriores.
+Desenvolvedores | Profissionais da área que implementarão o projeto escrito produzindo o sistema projetado nos documentos posteriores.
 
 3.2 Resumo dos Usuários
 
