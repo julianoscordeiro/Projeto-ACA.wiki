@@ -30,7 +30,7 @@ Problemática proposta pelo professor José Pedro Simão para auxiliar docentes 
 Problema | Tempo e esforço gasto na atividade de correção e elaboração de avaliações.
 -------- | -----------------------------
 Afeta | Docentes em geral.
-Impacto | Desgaste fisico e mental do professor devido a esta atividade desgastante, além de serviços extraclasse fora da cargo horária semanal de trabalho do professor. Gasto de tempo que poderiam ser utilizados de outra maneira, como planejamento de aula, que melhorariam a qualidade do ensino. 
+Impacto | Desgaste fisico e mental do professor devido a atividade desgastante de elaborar e corrigir avaliações, serviços muitas vezes executados extraclasse fora da cargo horária semanal de trabalho do professor. Gasto de tempo que poderiam ser utilizados de outra maneira, como planejamento de aula, que melhorariam a qualidade do ensino. 
 Solução | Uma plataforma web gratuito que auxilie o professor a elaborar provas para suas turmas e corrigi-las. 
 
 **3. Descrições dos Envolvidos e Usuários**
