@@ -11,7 +11,7 @@ Este documento objetiva, analisar e definir os recursos para o desenvolvimento d
 
 1.1 Finalidade
 
-Esse projeto será desenvolvido pelos discentes Fernando Barbosa e Juliano Cordeiro do curso técnico em Desenvolvimento de Sistema do Instituto Federal de Santa Catarina, campus Tubarão, nas disciplina Projeto Integrador II. A finalidade é apresentar e descrever as características gerais e motivações para o desenvolvimento dessa aplicação.
+Esse projeto será desenvolvido pelos discentes Fernando Barbosa e Juliano Cordeiro do curso técnico em Desenvolvimento de Sistema do Instituto Federal de Santa Catarina, campus Tubarão, na disciplina Projeto Integrador II. A finalidade é apresentar e descrever as características gerais e motivações para o desenvolvimento do sistema Prova Pro.
 
 1.2 Escopo
 
