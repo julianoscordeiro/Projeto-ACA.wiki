@@ -17,3 +17,10 @@ Entre as atividades de um professor, a correção de avaliações é uma das mai
 [Documento de Arquitetura de Software](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Documento-de-Arquitetura-de-Software)
 
 [Plano de Desenvolvimento de Software](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Plano-de-Desenvolvimento-de-Software)
+
+[Plano de Gerenciamento de Configuração](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+
+[Especificação de Casos de Uso](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso)
+
+[Regras de Negócio](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Regras-de-Neg%C3%B3cio)
+
