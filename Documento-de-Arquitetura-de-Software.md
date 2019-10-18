@@ -3,7 +3,8 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
 16/09/2019 | 1.0 | Criação do documento | Juliano Cordeiro
-17/09/2019 | 1.1 | Formatação do Documento; Itens 1, 2, 3, 4, 5, 7, 9, 10 | Juliano Cordeiro
+17/09/2019 | 1.1 | Formatação do Documento; Itens 1, 2, 3, 4, 5, 7, 8, 9 | Juliano Cordeiro
+18/10/2019 | 1.2 | Atualização do Banco de Dados; Itens 6, 7 | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -85,25 +86,33 @@ Routes esta camada que reconhece URLs e direciona a uma Controller especifica.
 
 6.1 Model
 
+Como pode ser observado cada tavela do banco de dados tem um Model correspondente que é utilizado para a interação com essa tabela. Através dos models se realiza a busca e inserção de dados nas tabelas do banco de dados atraves do Eloquent, que é um ORM que vem em conjunto com o Laravel. Estes arquivos encontram-se na pasta app/.
+
 6.2 View
 
+As views estão centralizadas em uma pasta, com exceção dos documentos de autenticação de acesso ao sistema. Encontram-se na pasta resources/views/auth e home. Nestas duas pastas contem-se os arquivos utilizados para a renderização da views.
+
+O Laravel possui um sistema completo de templates, BLADE, que permite, além de outras funcionalidades, o uso de herança e sub-views.
+
 6.3 Controller
+
+As controllers surgem por demanda, a medida que as classes de model são criadas, as classes de controller como o próprio nome diz funcionam como controladoras das requisições da View sobre os dados das models. Encontram-se na pasta app/http/controllers.
+
+O sistema de rotas mapea a requisições HTTP para as áreas do sistema responsáveis por tratá-las, localizadas na pasta routes/.
 
 **7. Visão de Dados**
 
 7.1 Modelo Lógico
 
-[Diagrama de banco de dados](https://github.com/julianoscordeiro/Projeto-ACA/files/3621692/Modelo.de.Banco.de.Dados.1.pdf), feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
+Diagrama de banco de dados, feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
 
-![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/65048449-8093a100-d93a-11e9-9a82-3c92a070ace3.png)
+![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/67091984-7b698200-f184-11e9-9d04-3d8008002af6.png)
 
-**8. Visão de implantação**
-
-**9. Tamanho e Desempenho**
+**8. Tamanho e Desempenho**
 
 O objetivo do sistema é fazer com que o máximo de usuários consigam acessar a aplicação e utilizar suas funcionalidades de forma rápida, afim de otimizar o tempo gasto com correção e elaboração de provas. Porem, os fatores de desempenho dependem do servidor hospedeiro.
 
-**10. Qualidade**
+**9. Qualidade**
 
 Com a definição da arquitetura dividida em três partes principais a aplicação, utilizando o padrão MVC, a manutenção do software se tomar mais simples, pois a estrutura facilita a localização dos trechos de códigos, sendo uma boa solução para o modelo de aplicação web a desenvolver.
 
