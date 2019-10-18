@@ -4,7 +4,7 @@ Data | Versão | Descrição | Autor
 
 **1. Introdução**
 
-Documento que descreve as atividades do Gerenciamento de Configuração e Mudança (CCM), do projeto.
+Documento que descreve as atividades do Gerenciamento de Configuração e Mudança do projeto.
 
 1.1 Finalidade
 
