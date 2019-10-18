@@ -4,7 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
 28/08/2019 | 1.0 | Introdução; Item 5.3 | Juliano Cordeiro
 16/09/2019 | 1.1 | Formatação do documento; Itens 1, 2, 3, 5 e 6 | Juliano Cordeiro
-18/10/2019 | 1.1 | Atualização ; Itens 3, 6 | Juliano Cordeiro
+18/10/2019 | 1.2 | Itens 3, 6 | Juliano Cordeiro
 
 **1. Introdução**
 
