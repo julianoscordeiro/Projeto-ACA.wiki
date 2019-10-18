@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
 28/08/2019 | 1.0 | Introdução; Item 5.3 | Juliano Cordeiro
 16/09/2019 | 1.1 | Formatação do documento; Itens 1, 2, 3, 5 e 6 | Juliano Cordeiro
+18/10/2019 | 1.1 | Atualização ; Itens 3, 6 | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -53,12 +54,12 @@ Administradores do Sistema | Responsáveis por manter o sistema.
 
 Necessidade | Prioridade | Preocupações | Situação Atual
 ----------- | ---------- | ------------ | ----------
-Acessar o sistema | Baixa | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login concluídas; verificar a funcionalidade recuperar e-mail e senha
-Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Em desenvolvimento: configurar mostrar imagem em visualizar questão, editar icons  
-Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Em desenvolvimento: Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover 
-Gerenciar turmas e alunos | Média | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | A desenvolver
-Adicionar provas a turmas | Média | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | A desenvolver
-Gerenciar Correções | Média | Criar [Prototipagem 1](https://user-images.githubusercontent.com/53874458/63641765-2b8da380-c68a-11e9-94e3-ad2667ec9cab.png); [Prototipagem 2](https://user-images.githubusercontent.com/53874458/63641771-3811fc00-c68a-11e9-9ddf-79ff49f9cf7f.png); [Prototipagem 3](https://user-images.githubusercontent.com/53874458/63641776-43fdbe00-c68a-11e9-9c06-05e30f49a284.png); [Prototipagem 4](https://user-images.githubusercontent.com/53874458/63641788-845d3c00-c68a-11e9-8bb4-fbe6748538c2.png) | A desenvolver
+Acessar o sistema | Baixa | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login concluídas; Para entrega final verificar a funcionalidade recuperar e-mail e senha
+Gerenciar questões | Media | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  verificar funcionalidades e front end  
+Gerenciar provas | Media | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Para entrega final verificar funcionalidades e front end
+Gerenciar turmas e alunos | Alta | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | Para entrega final verificar funcionalidades e front end
+Adicionar provas a turmas | Alta | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | Para entrega final verificar funcionalidades e front end
+Gerenciar Correções | Alta | Criar [Prototipagem 1](https://user-images.githubusercontent.com/53874458/63641765-2b8da380-c68a-11e9-94e3-ad2667ec9cab.png); [Prototipagem 2](https://user-images.githubusercontent.com/53874458/63641771-3811fc00-c68a-11e9-9ddf-79ff49f9cf7f.png); [Prototipagem 3](https://user-images.githubusercontent.com/53874458/63641776-43fdbe00-c68a-11e9-9c06-05e30f49a284.png); [Prototipagem 4](https://user-images.githubusercontent.com/53874458/63641788-845d3c00-c68a-11e9-8bb4-fbe6748538c2.png) | A desenvolver
 
 **4. Ambiente do Usuário**
 
@@ -94,13 +95,25 @@ Modelo de Documentação | [Template]( https://www.dca.ufrn.br/~anderson/FTP/dca
 
 * RF 01: O Sistema deve solicitar e-mail e senha para acesso.
 
+RNF 01.02: Não efetuar acesso se o usuário não estiver cadastrado.
+
+RNF 01.01: Não efetuar acesso se e-mail ou senha informados forem inválidos.
+
 * RF 02: O Sistema deve permitir o cadastro de usuários.
+
+RNF 02.01: O sistema possui apenas um tipo de usuário.
 
 * RF 03: O sistema deve possuir na tela inicial orientação de uso e acesso às opções.
 
 6.1.2 Requisitos relacionados ao gerenciamento de questões
 
 * RF 04: Sistema deve permitir o cadastro de questões.
+
+RNF 04.01: A questão deve ter no máximo 5 alternativas.
+
+RNF 04.02: A questão deve ter apenas uma alternativa correta.
+
+RNF 04.03: A questão é disponibilizada para uso em provas apenas com todos os dados informados.
 
 * RF 05: O Sistema deve permitir a inserção de imagem em questões.
 
@@ -109,6 +122,8 @@ Modelo de Documentação | [Template]( https://www.dca.ufrn.br/~anderson/FTP/dca
 6.1.3 Requisitos relacionados ao gerenciamento de turmas
 
 * RF 07: O Sistema deve permitir o cadastro de turmas.
+
+RNF 07.01: A turma poderá ser criada sem cadastrar alunos.
 
 * RF 08: O Sistema deve conter um banco de turmas do usuário.
 
@@ -126,7 +141,11 @@ Modelo de Documentação | [Template]( https://www.dca.ufrn.br/~anderson/FTP/dca
 
 * RF 14: O Sistema deve permitir a vinculação de prova e turma.
 
+RNF 14.01: Uma prova pode ser vinculada a mais de uma turma.
+
 * RF 15: O Sistema deve permitir a emissão de provas.
+
+RNF 15.01: A prova por ser impressa ou salva no formato PDF.
 
 6.1.5 Requisitos relacionados a correção de provas
 
