@@ -19,7 +19,7 @@ Devido ao sistema ter diversas funcionalidades, foi decidido a utilização da f
 
 **3. Repositório**
 
-Nesta seção são tratados assuntos referentes ao repositório do projeto, tais as_ branchs_ e como elas devem ser nomeadas.
+Nesta seção são tratados assuntos referentes ao repositório do projeto, as branchs e como elas devem ser nomeadas.
 
 3.2 Utilização de branches
 
