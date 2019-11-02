@@ -24,3 +24,4 @@ Entre as atividades de um professor, a correção de avaliações é uma das mai
 
 [Regras de Negócio](https://github.com/julianoscordeiro/Projeto-ACA/wiki/Regras-de-Neg%C3%B3cio)
 
+[Manual de Uso] (https://github.com/julianoscordeiro/Projeto-ACA/files/3800664/Manual.de.Uso.-.Sistema.Prova.Pro.pdf)
