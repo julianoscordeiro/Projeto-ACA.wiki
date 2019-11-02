@@ -1,7 +1,7 @@
 Data | Versão | Descrição | Autor
 ---- | ------ | --------- | -----
 18/10/2019 | 1.0 | Introdução; Items 1, 2, 3 | Juliano Cordeiro
-02/11/2019 | 1.1 | Introdução; Item 3 | Juliano Cordeiro
+02/11/2019 | 1.1 | Item 3 | Juliano Cordeiro
 
 **1. Introdução**
 
