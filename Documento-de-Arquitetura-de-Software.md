@@ -5,6 +5,7 @@ Data | Versão | Descrição | Autor
 16/09/2019 | 1.0 | Criação do documento | Juliano Cordeiro
 17/09/2019 | 1.1 | Formatação do Documento; Itens 1, 2, 3, 4, 5, 7, 8, 9 | Juliano Cordeiro
 18/10/2019 | 1.2 | Atualização do Banco de Dados; Itens 6, 7 | Juliano Cordeiro
+02/11/2019 | 1.3 | Atualização do Banco de Dados; Itens 7 | Juliano Cordeiro
 
 **1. Introdução**
 
