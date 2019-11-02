@@ -106,7 +106,7 @@ O sistema de rotas mapea a requisições HTTP para as áreas do sistema respons�
 
 Diagrama de banco de dados, feito na ferramenta [MySQL Workbench](https://www.mysql.com/products/workbench/).
 
-![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/67091984-7b698200-f184-11e9-9d04-3d8008002af6.png)
+![Banco de Dados - Prova Pro](https://user-images.githubusercontent.com/53874458/68070550-b35cf180-fd4e-11e9-8ae7-549725b9a2da.png)
 
 **8. Tamanho e Desempenho**
 
