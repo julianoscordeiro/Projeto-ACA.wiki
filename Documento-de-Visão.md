@@ -5,6 +5,7 @@ Data | Versão | Descrição | Autor
 28/08/2019 | 1.0 | Introdução; Item 5.3 | Juliano Cordeiro
 16/09/2019 | 1.1 | Formatação do documento; Itens 1, 2, 3, 5 e 6 | Juliano Cordeiro
 18/10/2019 | 1.2 | Itens 3, 6 | Juliano Cordeiro
+02/11/2019 | 1.3 | Itens 3, 6 | Juliano Cordeiro
 
 **1. Introdução**
 
@@ -54,12 +55,12 @@ Administradores do Sistema | Responsáveis por manter o sistema.
 
 Necessidade | Prioridade | Preocupações | Situação Atual
 ----------- | ---------- | ------------ | ----------
-Acessar o sistema | Baixa | Criar sistema de autenticação de usuário; Criar um template default | Tela inicial, de registro e login concluídas; Para entrega final verificar a funcionalidade recuperar e-mail e senha
-Gerenciar questões | Media | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  verificar funcionalidades e front end  
-Gerenciar provas | Media | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Para entrega final verificar funcionalidades e front end
-Gerenciar turmas e alunos | Alta | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | Para entrega final verificar funcionalidades e front end
-Adicionar provas a turmas | Alta | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar opção embaralhar prova; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | Para entrega final verificar funcionalidades e front end
-Gerenciar Correções | Alta | Criar [Prototipagem 1](https://user-images.githubusercontent.com/53874458/63641765-2b8da380-c68a-11e9-94e3-ad2667ec9cab.png); [Prototipagem 2](https://user-images.githubusercontent.com/53874458/63641771-3811fc00-c68a-11e9-9ddf-79ff49f9cf7f.png); [Prototipagem 3](https://user-images.githubusercontent.com/53874458/63641776-43fdbe00-c68a-11e9-9c06-05e30f49a284.png); [Prototipagem 4](https://user-images.githubusercontent.com/53874458/63641788-845d3c00-c68a-11e9-8bb4-fbe6748538c2.png) | A desenvolver
+Acessar o sistema | Baixa | Criar sistema de autenticação de usuário; Criar um template default | Verificado para entrega final
+Gerenciar questões | Alta | Criar listagem de questões do usuário; Criar opção para criar novas questões; Criar menu de opções das questões: buscar, visualizar, excluir, editar |  Verificado para entrega final; imagens vinculadas, mas não é possível visualiza-las e nem imprimi-las nas provas
+Gerenciar provas | Alta | Criar listagem de provas; Criar acesso para criar nova prova; Criar menu de opções das provas: buscar, visualizar, excluir, editar; Criar formulário de criação de provas; Criar listagem de questões; Criar busca de questão; Criar menu de opções das questões: visualizar, adicionar, remover | Verificado para entrega final
+Gerenciar turmas e alunos | Alta | Criar listagem de turmas; Criar menu de opções de turmas: adicionar provas, imprimir provas, excluir, editar e inserir alunos, buscar; Criar formulário de turma; Criar listagem de alunos; Criar menu de opções de alunos: excluir, editar, adicionar; Criar importação de listagem de alunos; Criar formulário de aluno | Verificado para entrega final
+Adicionar provas a turmas | Alta | Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar; Criar formulário da prova e valores de questão; Criar listagem de provas; Criar menu de opções de alunos: visualizar, adicionar, remover, buscar | Verificado para entrega final
+Gerenciar Correções | Alta | Criar listagem de provas relacionadas a turmas; Criar excluir correção e corrigir prova; Criar lista para selecionar o aluno; Vincular questões e gabaritos para seleção e correção; Criar listagem de provas corrigidas; Criar acesso ao relatório de notas; Exibir notas dos alunos nas provas relacionadas; Criar inserção de peso das questões | Para entrega final: Verificar relatório de notas e os vínculos turmas/alunos; Inserções no banco de dados
 
 **4. Ambiente do Usuário**
 
@@ -149,13 +150,11 @@ RNF 15.01: A prova por ser impressa ou salva no formato PDF.
 
 6.1.5 Requisitos relacionados a correção de provas
 
-* RF 16: O Sistema deve permitir a importação de imagem.
+* RF 16: O Sistema deve permitir o cadastro de gabaritos.
 
-* RF 17: O Sistema deve permitir o cadastro de gabaritos.
+* RF 17: O Sistema deve permitir a correção de gabaritos.
 
-* RF 18: O Sistema deve permitir a correção de gabaritos.
-
-* RF 19: O Sistema deve calcular notas de provas.
+* RF 18: O Sistema deve calcular notas de provas.
 
 6.1.6 Requisitos suplementares
 
